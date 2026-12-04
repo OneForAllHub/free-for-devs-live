@@ -1,39 +1,39 @@
 name,category,status,http_code,latency_ms,free_tier,url
-Google AI Studio,AI Inference,UP,200,227,Free Gemini API tier for prototyping,https://aistudio.google.com/
-GroqCloud,AI Inference,UP,200,87,Free rate-limited LPU inference API,https://groq.com/
-Hugging Face Spaces,AI Inference,UP,200,123,Free CPU basic Spaces for Gradio/Streamlit/Docker,https://huggingface.co/spaces
-OpenRouter,AI Inference,UP,200,69,Multiple :free hosted open-weight LLM models,https://openrouter.ai/
-PostHog,Analytics,UP,200,66,1M product analytics events & 5k session replays/mo,https://posthog.com/
-Auth0,Auth,UP,200,160,"25,000 monthly active users, social logins",https://auth0.com/
-Clerk,Auth,UP,200,153,"10,000 monthly active users free with prebuilt UI",https://clerk.com/
-GitHub Actions,CI/CD,UP,200,200,"Unlimited minutes on public repos, 2,000 mins/mo private",https://github.com/features/actions
-AWS Free Tier,Cloud VMs,UP,200,178,1M Lambda requests/mo always free + 12-mo EC2/RDS trial,https://aws.amazon.com/free/
-Google Cloud Free Tier,Cloud VMs,UP,200,64,"e2-micro VM, Cloud Run 2M requests/mo, 5 GB storage",https://cloud.google.com/free
-Oracle Cloud Always Free,Cloud VMs,UP,200,318,"Up to 4 ARM Ampere OCPUs, 24 GB RAM, 200 GB block storage",https://www.oracle.com/cloud/free/
-CockroachDB Serverless,Database,UP,200,63,"10 GB storage, 50M Request Units/mo",https://www.cockroachlabs.com/
-MongoDB Atlas,Database,UP,200,519,512 MB shared M0 cluster forever free,https://www.mongodb.com/atlas
-Neon Serverless Postgres,Database,UP,200,152,"0.5 GB storage, branching, autoscaling Postgres",https://neon.tech/
-Supabase,Database,UP,200,95,"2 active Postgres projects, 500 MB DB, 50k MAU auth",https://supabase.com/
-Turso (libSQL),Database,UP,200,102,"500 databases, 9 GB storage, 1B row reads/mo",https://turso.tech/
-Upstash Redis,Database,UP,200,156,"10,000 commands/day serverless Redis & Kafka",https://upstash.com/
-Brevo (Sendinblue),Email,UP,200,29,300 transactional emails/day free,https://www.brevo.com/
-Mailgun,Email,UP,200,83,100 emails/day free sandbox/flex tier,https://www.mailgun.com/
-Resend,Email,UP,200,193,"3,000 emails/mo (100/day) developer email API",https://resend.com/
-Cloudflare Pages,Hosting,UP,200,286,"Unlimited static sites, 500 builds/mo, unlimited bandwidth",https://pages.cloudflare.com/
-Fly.io,Hosting,UP,200,104,Pay-as-you-go with small free allowances & global edge VMs,https://fly.io/
-GitHub Pages,Hosting,UP,200,81,Free static hosting directly from GitHub repositories,https://pages.github.com/
-Koyeb,Hosting,UP,200,222,1 free nano web service + global edge network,https://www.koyeb.com/
-Netlify Starter,Hosting,UP,200,132,"100 GB bandwidth/mo, 300 build mins, edge functions",https://www.netlify.com/
+Google AI Studio,AI Inference,UP,200,185,Free Gemini API tier for prototyping,https://aistudio.google.com/
+GroqCloud,AI Inference,UP,200,120,Free rate-limited LPU inference API,https://groq.com/
+Hugging Face Spaces,AI Inference,UP,200,154,Free CPU basic Spaces for Gradio/Streamlit/Docker,https://huggingface.co/spaces
+OpenRouter,AI Inference,UP,200,106,Multiple :free hosted open-weight LLM models,https://openrouter.ai/
+PostHog,Analytics,UP,200,92,1M product analytics events & 5k session replays/mo,https://posthog.com/
+Auth0,Auth,UP,200,126,"25,000 monthly active users, social logins",https://auth0.com/
+Clerk,Auth,UP,200,234,"10,000 monthly active users free with prebuilt UI",https://clerk.com/
+GitHub Actions,CI/CD,UP,200,365,"Unlimited minutes on public repos, 2,000 mins/mo private",https://github.com/features/actions
+AWS Free Tier,Cloud VMs,UP,200,215,1M Lambda requests/mo always free + 12-mo EC2/RDS trial,https://aws.amazon.com/free/
+Google Cloud Free Tier,Cloud VMs,UP,200,149,"e2-micro VM, Cloud Run 2M requests/mo, 5 GB storage",https://cloud.google.com/free
+Oracle Cloud Always Free,Cloud VMs,UP,200,98,"Up to 4 ARM Ampere OCPUs, 24 GB RAM, 200 GB block storage",https://www.oracle.com/cloud/free/
+CockroachDB Serverless,Database,UP,200,603,"10 GB storage, 50M Request Units/mo",https://www.cockroachlabs.com/
+MongoDB Atlas,Database,UP,200,609,512 MB shared M0 cluster forever free,https://www.mongodb.com/atlas
+Neon Serverless Postgres,Database,UP,200,234,"0.5 GB storage, branching, autoscaling Postgres",https://neon.tech/
+Supabase,Database,UP,200,129,"2 active Postgres projects, 500 MB DB, 50k MAU auth",https://supabase.com/
+Turso (libSQL),Database,UP,200,238,"500 databases, 9 GB storage, 1B row reads/mo",https://turso.tech/
+Upstash Redis,Database,UP,200,157,"10,000 commands/day serverless Redis & Kafka",https://upstash.com/
+Brevo (Sendinblue),Email,UP,200,61,300 transactional emails/day free,https://www.brevo.com/
+Mailgun,Email,UP,200,111,100 emails/day free sandbox/flex tier,https://www.mailgun.com/
+Resend,Email,UP,200,153,"3,000 emails/mo (100/day) developer email API",https://resend.com/
+Cloudflare Pages,Hosting,UP,200,244,"Unlimited static sites, 500 builds/mo, unlimited bandwidth",https://pages.cloudflare.com/
+Fly.io,Hosting,UP,200,307,Pay-as-you-go with small free allowances & global edge VMs,https://fly.io/
+GitHub Pages,Hosting,UP,200,78,Free static hosting directly from GitHub repositories,https://pages.github.com/
+Koyeb,Hosting,UP,200,292,1 free nano web service + global edge network,https://www.koyeb.com/
+Netlify Starter,Hosting,UP,200,222,"100 GB bandwidth/mo, 300 build mins, edge functions",https://www.netlify.com/
 Render Free,Hosting,UP,200,141,Free web services (spins down on idle) & static sites,https://render.com/
-Vercel Hobby,Hosting,UP,200,58,"100 GB bandwidth/mo, serverless functions, preview deploys",https://vercel.com/
-Better Stack,Monitoring,UP,200,39,10 uptime monitors (3-min checks) + status page,https://betterstack.com/
-Grafana Cloud,Monitoring,UP,200,107,"10k metrics series, 50 GB logs & traces",https://grafana.com/products/cloud/
-Sentry,Monitoring,UP,200,247,"5,000 errors/mo, performance tracing for 1 user",https://sentry.io/
-Cloudflare Tunnel,Networking,UP,200,71,Unlimited zero-trust tunnels without opening ports,https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
-Tailscale,Networking,UP,200,417,Free personal mesh VPN for up to 100 devices,https://tailscale.com/
-ngrok,Networking,UP,200,97,1 free static domain + local tunnel inspection,https://ngrok.com/
-Cloudflare Workers,Serverless,UP,200,75,"100,000 requests/day globally at the edge",https://workers.cloudflare.com/
-Val Town,Serverless,UP,200,536,Free TypeScript serverless cron & HTTP endpoints,https://www.val.town/
-Backblaze B2,Storage & CDN,UP,403,84,10 GB S3-compatible object storage free,https://www.backblaze.com/cloud-storage
-Cloudflare R2,Storage & CDN,UP,200,553,"10 GB storage/mo, zero egress fees",https://www.cloudflare.com/developer-platform/products/r2/
-Cloudinary,Storage & CDN,UP,200,92,25 credits/mo image & video optimization CDN,https://cloudinary.com/
+Vercel Hobby,Hosting,UP,200,132,"100 GB bandwidth/mo, serverless functions, preview deploys",https://vercel.com/
+Better Stack,Monitoring,UP,200,60,10 uptime monitors (3-min checks) + status page,https://betterstack.com/
+Grafana Cloud,Monitoring,UP,200,148,"10k metrics series, 50 GB logs & traces",https://grafana.com/products/cloud/
+Sentry,Monitoring,UP,200,413,"5,000 errors/mo, performance tracing for 1 user",https://sentry.io/
+Cloudflare Tunnel,Networking,UP,200,108,Unlimited zero-trust tunnels without opening ports,https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+Tailscale,Networking,UP,200,147,Free personal mesh VPN for up to 100 devices,https://tailscale.com/
+ngrok,Networking,UP,200,135,1 free static domain + local tunnel inspection,https://ngrok.com/
+Cloudflare Workers,Serverless,UP,200,321,"100,000 requests/day globally at the edge",https://workers.cloudflare.com/
+Val Town,Serverless,UP,200,451,Free TypeScript serverless cron & HTTP endpoints,https://www.val.town/
+Backblaze B2,Storage & CDN,UP,200,177,10 GB S3-compatible object storage free,https://www.backblaze.com/cloud-storage
+Cloudflare R2,Storage & CDN,UP,200,305,"10 GB storage/mo, zero egress fees",https://www.cloudflare.com/developer-platform/products/r2/
+Cloudinary,Storage & CDN,UP,200,110,25 credits/mo image & video optimization CDN,https://cloudinary.com/
